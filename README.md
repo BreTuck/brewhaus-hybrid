@@ -1,1 +1,1 @@
-# brewhaus-hybrid
+# BrewHaus
