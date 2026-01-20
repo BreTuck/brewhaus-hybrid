@@ -2,13 +2,13 @@
 // learn more about it in the docs: https://pris.ly/d/prisma-schema
 
 generator client {
-  provider        = "prisma-client"
-  output          = "../src/generated/prisma"
-  moduleFormat    = "cjs"
+  provider = "prisma-client-js"
+  // No output, No previewFeatures, No moduleFormat
 }
 
 datasource db {
   provider = "sqlite"
+  url = env("DATABASE_URL")
 }
 
 model User {

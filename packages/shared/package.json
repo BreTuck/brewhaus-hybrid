@@ -6,6 +6,9 @@
   "types": "./src/index.ts",
   "private": true,
   "scripts": {
+    "build": "tsc",
+    "clean": "rimraf --dist",
+    "dev": " tsc --watch",
     "lint": "eslint ."
   },
   "keywords": [],
